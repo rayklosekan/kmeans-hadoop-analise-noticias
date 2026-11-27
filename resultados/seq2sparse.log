@@ -1,0 +1,67 @@
+Running on hadoop, using /home/pc/hadoop/bin/hadoop and HADOOP_CONF_DIR=
+MAHOUT-JOB: /usr/local/mahout/mahout-examples-0.13.0-job.jar
+26/11/27 12:39:00 INFO SparseVectorsFromSequenceFiles: Maximum n-gram size is: 1
+26/11/27 12:39:00 INFO SparseVectorsFromSequenceFiles: Minimum LLR value: 1.0
+26/11/27 12:39:00 INFO SparseVectorsFromSequenceFiles: Number of reduce tasks: 1
+26/11/27 12:39:00 INFO SparseVectorsFromSequenceFiles: Tokenizing documents in /seqreuters
+26/11/27 12:39:02 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8032
+26/11/27 12:39:02 INFO JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/pc/.staging/job_1795793855469_0001
+26/11/27 12:39:04 INFO FileInputFormat: Total input files to process : 1
+26/11/27 12:39:04 INFO JobSubmitter: number of splits:1
+26/11/27 12:39:05 INFO JobSubmitter: Submitting tokens for job: job_1795793855469_0001
+26/11/27 12:39:05 INFO JobSubmitter: Executing with tokens: []
+26/11/27 12:39:05 INFO Configuration: resource-types.xml not found
+26/11/27 12:39:05 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/27 12:39:06 INFO YarnClientImpl: Submitted application application_1795793855469_0001
+26/11/27 12:39:06 INFO Job: The url to track the job: http://rayk.localdomain:8088/proxy/application_1795793855469_0001/
+26/11/27 12:39:06 INFO Job: Running job: job_1795793855469_0001
+26/11/27 12:39:13 INFO Job: Job job_1795793855469_0001 running in uber mode : false
+26/11/27 12:39:13 INFO Job:  map 0% reduce 0%
+26/11/27 12:39:13 INFO Job: Job job_1795793855469_0001 failed with state FAILED due to: Application application_1795793855469_0001 failed 2 times due to AM Container for appattempt_1795793855469_0001_000002 exited with  exitCode: 1
+Failing this attempt.Diagnostics: [2026-11-27 12:39:12.586]Exception from container-launch.
+Container id: container_1795793855469_0001_02_000001
+Exit code: 1
+
+[2026-11-27 12:39:12.592]Container exited with a non-zero exit code 1. Error file: prelaunch.err.
+Last 4096 bytes of prelaunch.err :
+Last 4096 bytes of stderr :
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/pc/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/tmp/hadoop-pc/nm-local-dir/usercache/pc/appcache/application_1795793855469_0001/filecache/11/job.jar/job.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Reload4jLoggerFactory]
+
+
+[2026-11-27 12:39:12.592]Container exited with a non-zero exit code 1. Error file: prelaunch.err.
+Last 4096 bytes of prelaunch.err :
+Last 4096 bytes of stderr :
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/pc/hadoop/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/tmp/hadoop-pc/nm-local-dir/usercache/pc/appcache/application_1795793855469_0001/filecache/11/job.jar/job.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Reload4jLoggerFactory]
+
+
+For more detailed output, check the application tracking page: http://rayk.localdomain:8088/cluster/app/application_1795793855469_0001 Then click on links to logs of each attempt.
+. Failing the application.
+26/11/27 12:39:13 INFO Job: Counters: 0
+Exception in thread "main" java.lang.IllegalStateException: Job failed!
+	at org.apache.mahout.vectorizer.DocumentProcessor.tokenizeDocuments(DocumentProcessor.java:95)
+	at org.apache.mahout.vectorizer.SparseVectorsFromSequenceFiles.run(SparseVectorsFromSequenceFiles.java:257)
+	at org.apache.hadoop.util.ToolRunner.run(ToolRunner.java:82)
+	at org.apache.hadoop.util.ToolRunner.run(ToolRunner.java:97)
+	at org.apache.mahout.vectorizer.SparseVectorsFromSequenceFiles.main(SparseVectorsFromSequenceFiles.java:56)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.util.ProgramDriver$ProgramDescription.invoke(ProgramDriver.java:71)
+	at org.apache.hadoop.util.ProgramDriver.run(ProgramDriver.java:144)
+	at org.apache.hadoop.util.ProgramDriver.driver(ProgramDriver.java:156)
+	at org.apache.mahout.driver.MahoutDriver.main(MahoutDriver.java:195)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.util.RunJar.run(RunJar.java:333)
+	at org.apache.hadoop.util.RunJar.main(RunJar.java:254)

@@ -1,0 +1,6 @@
+2026-11-27 12:42:41,188 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8032
+File /tmp/logs/pc/logs-tfile/application_1795793855469_0001 does not exist.
+File /tmp/logs/pc/bucket-logs-tfile/0001/application_1795793855469_0001 does not exist.
+
+Can not find any log file matching the pattern: [ALL] for the application: application_1795793855469_0001
+Can not find the logs for the application: application_1795793855469_0001 with the appOwner: pc

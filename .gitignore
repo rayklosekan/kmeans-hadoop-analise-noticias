@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ambiente-kmeans/
+C50/
+C50.zip
+*.tar.gz
+.DS_Store
